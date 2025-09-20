@@ -1,0 +1,9 @@
+{% extends "api/base.html" %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<h1>Welcome, {{ username }}!</h1>
+<p>This is your personalized home page.</p>
+<div class="button-group">
+    <a href="{% url 'logout' %}"><button type="button">Logout</button></a>
+</div>
+{% endblock %}
